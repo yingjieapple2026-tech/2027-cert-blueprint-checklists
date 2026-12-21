@@ -32,7 +32,7 @@ Use this if you studied SY0-701 and plan to sit SY0-801. Check your appointment 
 
 Cover the answers and explain the decision you found hardest. Change one fact and try again. For example, if the first desk still cannot print at 9:30, what happens to the second update?
 
-You can use the [701 to 801 checklist](../checklists/sy0-801-vs-sy0-701.md) to annotate your notes or try the [free ten-question diagnostic for SY0-801](https://nextgencertprep.com/sy0-801/diagnostic/?utm_source=github&utm_medium=referral) without signing in.
+You can use the [701 to 801 checklist](../checklists/sy0-801-vs-sy0-701.md) to annotate your notes or try the [free ten-question diagnostic for SY0-801](https://nextgencertprep.com/sy0-801/diagnostic/?utm_source=github&utm_medium=referral&utm_campaign=sy0_801_drill) without signing in.
 
 NextGenCertPrep wrote this exercise with AI assistance. CompTIA does not endorse it. The objective references link to CompTIA’s published outlines for [SY0-701, document version 5.0][old] and [SY0-801 V8, document version 2.0][new]. The crosswalk and festival scenarios are independent study material. Each domain gets one decision here, so the exercise does not reproduce exam weights or predict a score.
 

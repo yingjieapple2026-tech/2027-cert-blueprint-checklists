@@ -81,7 +81,7 @@ No. The first setting that includes R2 now needs `850 + 360 = 1,210` tokens. Low
 
 </details>
 
-If you want a second check, question 6 in the [free MLA-C02 diagnostic](https://nextgencertprep.com/mla-c02/diagnostic/?utm_source=github&utm_medium=referral) asks you to distinguish precision from recall. You can jump to it by number. No account is required.
+If you want a second check, question 6 in the [free MLA-C02 diagnostic](https://nextgencertprep.com/mla-c02/diagnostic/?utm_source=github&utm_medium=referral&utm_campaign=mla_c02_drill) asks you to distinguish precision from recall. You can jump to it by number. No account is required.
 
 [Return to the MLA-C02 checklist](../checklists/aws-mla-c02-blueprint.md)
 
