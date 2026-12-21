@@ -1,5 +1,14 @@
 # Study checklists for SY0-801, MLA-C02, GH-600 and AB-620
 
+Have notes from an older exam? Test one decision before you rewrite them.
+
+- **AWS MLA-C01 to MLA-C02** · [How can five Bedrock matches produce only three passages?](practice/mla-c02-transition-drill.md) Count the distinct passages and choose a retrieval setting within budget.
+- **Security+ SY0-701 to SY0-801** · [Make five decisions at a film festival](practice/sy0-801-transition-drill.md), from keeping the ticket printers working to checking whether staff training helped.
+
+Both exercises include worked answers and links to the relevant objectives. You can do them entirely on GitHub.
+
+## Choose a checklist
+
 Use the exam code on your appointment to choose a checklist. These checklists cover selected skills from public exam guides reviewed on December 21, 2026. Check the provider’s registration page for your language, fee and exam format.
 
 NextGenCertPrep maintains these checklists and provides the optional practice exercises. The linked exercises are free and require no account. Each diagnostic has ten single-answer questions. Use your mistakes to plan a review. The report shows accuracy on answered questions and explains each choice. A short practice result cannot predict your official score.

@@ -2,6 +2,8 @@
 
 Reviewed December 21, 2026. Check your appointment before setting a practice timer.
 
+[Try the Bedrock exercise](../practice/mla-c02-transition-drill.md). Five matching chunks can return only three sections. Can you recover the missing evidence within the token budget?
+
 - The [AWS booking page](https://aws.amazon.com/certification/certified-machine-learning-engineer-associate/) lists the English ME1-C02 beta at 85 questions, 170 minutes and US$75.
 - The [MLA-C02 exam guide](https://docs.aws.amazon.com/aws-certification/latest/machine-learning-engineer-associate-02/machine-learning-engineer-associate-02.html) describes 50 scored and 15 unscored questions. Use your booking for the exact fee and time limit.
 - [AWS announced January 14, 2027](https://aws.amazon.com/blogs/training-and-certification/september-2026-new-offerings/) as the planned general availability date. The registration page gives January 13, 2027 for all languages at the top, but its Key dates section still lists September 28, 2026 for English MLA-C01 and shows general availability as TBD. Confirm your version when scheduling.
