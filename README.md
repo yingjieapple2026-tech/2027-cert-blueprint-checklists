@@ -8,7 +8,7 @@ Have notes from an older exam? Test one decision before you rewrite them.
 
 Each exercise includes worked answers and sources. You can do them entirely on GitHub.
 
-If you prefer video, try the [five-search RAG example](https://youtu.be/vDtxUF1nfl4) or [check an old MLA-C01 note for data leakage](https://youtu.be/ilWY37viG-E). For Security+, [decide how much data a service can lose](https://youtu.be/Yted9jJ_1TI) before you compare your answer with the recovery target. For the newer agent exams, walk through [GH-600 MCP scope & least-privilege guardrails in 62 seconds](https://youtu.be/M73wOSHJd7U) or the [Dec 18 AB-620 planning weights & escalation question in 65 seconds](https://youtu.be/Hlo7d4xfS50).
+If you prefer video, try the [five-search RAG example](https://youtu.be/vDtxUF1nfl4) or [check an old MLA-C01 note for data leakage](https://youtu.be/ilWY37viG-E). For Security+, try the [46-second SY0-801 Zero Trust PE vs PEP Short](https://youtube.com/shorts/04D3CiRNFec) or [decide how much data a service can lose](https://youtu.be/Yted9jJ_1TI). For the newer agent exams, walk through the [46-second Claude CCAR-F Tool Description vs Host Auth Short](https://youtube.com/shorts/HTg_gK1EVrw), [GH-600 MCP scope & least-privilege guardrails in 62 seconds](https://youtu.be/M73wOSHJd7U), or the [Dec 18 AB-620 planning weights & escalation question in 65 seconds](https://youtu.be/Hlo7d4xfS50).
 
 ## Choose a checklist
 
@@ -35,7 +35,7 @@ Prefer spaced repetition? Import these 100% original, MIT-licensed decks directl
 | --- | --- | --- | --- |
 | **GitHub GH-600** (24 cards, 6 domains) | [gh-600-agentic-ai-flashcards.apkg](anki/gh-600-agentic-ai-flashcards.apkg) | [gh-600-flashcards.tsv](anki/gh-600-flashcards.tsv) | [GH-600 MCP & Guardrails Cheat Sheet](https://nextgencertprep.com/tools/gh-600-mcp-cheat-sheet/?utm_source=github&utm_medium=referral&utm_campaign=gh_600_anki) |
 | **Microsoft AB-620** (24 cards, Dec 18 outline) | [ab-620-copilot-studio-flashcards.apkg](anki/ab-620-copilot-studio-flashcards.apkg) | [ab-620-flashcards.tsv](anki/ab-620-flashcards.tsv) | [AB-620 Copilot Studio Pattern Picker](https://nextgencertprep.com/tools/ab-620-agent-pattern-picker/?utm_source=github&utm_medium=referral&utm_campaign=ab_620_picker) |
-| **Claude Certifications (CCAR-F/P + CCDV-F)** (24 cards) | [claude-certified-architect-developer-flashcards.apkg](anki/claude-certified-architect-developer-flashcards.apkg) | [claude-flashcards.tsv](anki/claude-flashcards.tsv) | [CCAR-F Free Diagnostic](https://nextgencertprep.com/ccar-f/diagnostic/?utm_source=github&utm_medium=referral&utm_campaign=claude_anki) · [CCDV-F Diagnostic](https://nextgencertprep.com/ccdv-f/diagnostic/?utm_source=github&utm_medium=referral&utm_campaign=claude_anki) |
+| **Claude Certifications (CCAR-F/P + CCDV-F)** (24 cards) | [claude-certified-architect-developer-flashcards.apkg](anki/claude-certified-architect-developer-flashcards.apkg) | [claude-flashcards.tsv](anki/claude-flashcards.tsv) | [CCAR-F vs CCDV-F](https://nextgencertprep.com/ccar-f-vs-ccdv-f/?utm_source=github&utm_medium=referral&utm_campaign=claude_anki) · [CCAR-F vs CCAR-P](https://nextgencertprep.com/ccar-f-vs-ccar-p/?utm_source=github&utm_medium=referral&utm_campaign=claude_anki) · [Practice Exam](https://nextgencertprep.com/claude-certified-architect-practice-exam/?utm_source=github&utm_medium=referral&utm_campaign=claude_anki) |
 | **Google Cloud Generative AI Leader** (20 cards) | [google-cloud-genai-leader-flashcards.apkg](anki/google-cloud-genai-leader-flashcards.apkg) | [gcp-genai-leader-flashcards.tsv](anki/gcp-genai-leader-flashcards.tsv) | [GCP Gen AI Leader Free Diagnostic](https://nextgencertprep.com/generative-ai-leader/diagnostic/?utm_source=github&utm_medium=referral&utm_campaign=gcp_genai_anki) |
 
 ## How to use the checklists
@@ -54,7 +54,7 @@ In the December 18, 2026 English revision, Microsoft increased the weight of pla
 | Integrate and extend agents in Copilot Studio | 20–25% |
 | Test and manage agents | 25–30% |
 
-See [Microsoft’s change log](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-620#change-log) for the revised tasks. Verify the guide for the language you booked.
+See [Microsoft’s change log](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-620#change-log) for the revised tasks, or compare [AB-620 vs retired AI-102 and active AI-103 / AB-100 / AI-500](https://nextgencertprep.com/ab-620/topics/ab-620-vs-ai-102/?utm_source=github&utm_medium=referral&utm_campaign=ab_620_readme). Verify the guide for the language you booked.
 
 ## Contributing & Strict Anti-Dump Policy
 
