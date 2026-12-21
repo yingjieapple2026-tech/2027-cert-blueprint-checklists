@@ -55,7 +55,7 @@ Check the ingestion and indexing step, then verify that a known passage from the
 
 ## Optional practice
 
-NextGenCertPrep maintains this checklist independently of AWS. Compare [C01 and C02 study notes](https://nextgencertprep.com/mla-c02/learn/?utm_source=github&utm_medium=referral&utm_campaign=mla_c02_checklist), drill [Bedrock RAG, Recall@K & Guardrails](https://nextgencertprep.com/mla-c02/topics/bedrock-rag-evaluation/?utm_source=github&utm_medium=referral&utm_campaign=mla_c02_checklist) or try [six AWS service decisions](https://nextgencertprep.com/tools/mla-c02-aws-service-picker/?utm_source=github&utm_medium=referral&utm_campaign=mla_c02_checklist). All are free without an account.
+NextGenCertPrep maintains this checklist independently of AWS. Compare [C01 and C02 study notes](https://nextgencertprep.com/mla-c02/learn/?utm_source=github&utm_medium=referral&utm_campaign=mla_c02_checklist), drill [Bedrock RAG, Recall@K & Guardrails](https://nextgencertprep.com/mla-c02/topics/bedrock-rag-evaluation/?utm_source=github&utm_medium=referral&utm_campaign=mla_c02_checklist), [SageMaker inference endpoints](https://nextgencertprep.com/mla-c02/topics/sagemaker-inference-endpoints/?utm_source=github&utm_medium=referral&utm_campaign=mla_c02_checklist), [SageMaker Pipelines & Model Monitor](https://nextgencertprep.com/mla-c02/topics/sagemaker-pipelines-model-monitor/?utm_source=github&utm_medium=referral&utm_campaign=mla_c02_checklist), or try [six AWS service decisions](https://nextgencertprep.com/tools/mla-c02-aws-service-picker/?utm_source=github&utm_medium=referral&utm_campaign=mla_c02_checklist). All are free without an account.
 
 ---
 
