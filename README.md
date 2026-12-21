@@ -4,8 +4,9 @@ Have notes from an older exam? Test one decision before you rewrite them.
 
 - **AWS MLA-C01 to MLA-C02** · [How can five Bedrock matches produce only three passages?](practice/mla-c02-transition-drill.md) Count the distinct passages and choose a retrieval setting within budget.
 - **Security+ SY0-701 to SY0-801** · [Make five decisions at a film festival](practice/sy0-801-transition-drill.md), from keeping the ticket printers working to checking whether staff training helped.
+- **Security+ ports** · [Does UDP 443 rule out HTTPS?](practice/security-plus-port-decisions.md) Review four support tickets on GitHub or [print a one-page worksheet](practice/security-plus-port-decisions.pdf).
 
-Both exercises include worked answers and links to the relevant objectives. You can do them entirely on GitHub.
+Each exercise includes worked answers and sources. You can do them entirely on GitHub.
 
 If you prefer video, try the [five-search RAG example](https://youtu.be/vDtxUF1nfl4) or [check an old MLA-C01 note for data leakage](https://youtu.be/ilWY37viG-E). For Security+, [decide how much data a service can lose](https://youtu.be/Yted9jJ_1TI) before you compare your answer with the recovery target.
 
