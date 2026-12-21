@@ -8,7 +8,7 @@ Have notes from an older exam? Test one decision before you rewrite them.
 
 Each exercise includes worked answers and sources. You can do them entirely on GitHub.
 
-If you prefer video, try the [five-search RAG example](https://youtu.be/vDtxUF1nfl4) or [check an old MLA-C01 note for data leakage](https://youtu.be/ilWY37viG-E). For Security+, [decide how much data a service can lose](https://youtu.be/Yted9jJ_1TI) before you compare your answer with the recovery target.
+If you prefer video, try the [five-search RAG example](https://youtu.be/vDtxUF1nfl4) or [check an old MLA-C01 note for data leakage](https://youtu.be/ilWY37viG-E). For Security+, [decide how much data a service can lose](https://youtu.be/Yted9jJ_1TI) before you compare your answer with the recovery target. For the newer agent exams, walk through [GH-600 MCP scope & least-privilege guardrails in 62 seconds](https://youtu.be/M73wOSHJd7U) or the [Dec 18 AB-620 planning weights & escalation question in 65 seconds](https://youtu.be/Hlo7d4xfS50).
 
 ## Choose a checklist
 
