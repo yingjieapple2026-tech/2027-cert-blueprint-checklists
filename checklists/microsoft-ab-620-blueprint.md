@@ -38,9 +38,16 @@ Sketch the approval workflow and define what happens after rejection or timeout.
 
 </details>
 
-## Optional practice & Anki deck
+## Optional practice, focused topic guides & Anki deck
 
-NextGenCertPrep maintains this checklist independently of Microsoft. Import the [24-card AB-620 Anki deck (.apkg)](../anki/ab-620-copilot-studio-flashcards.apkg) ([TSV](../anki/ab-620-flashcards.tsv)), explore the [AB-620 Copilot Studio Pattern Picker](https://nextgencertprep.com/tools/ab-620-agent-pattern-picker/?utm_source=github&utm_medium=referral&utm_campaign=ab_620_picker), try the [planning example](https://nextgencertprep.com/ab-620/learn/?utm_source=github&utm_medium=referral&utm_campaign=ab_620_checklist#example-D1), take a [ten-question diagnostic](https://nextgencertprep.com/ab-620/diagnostic/?utm_source=github&utm_medium=referral&utm_campaign=ab_620_checklist) or use [ten different timed questions](https://nextgencertprep.com/ab-620/mock-exam/?utm_source=github&utm_medium=referral&utm_campaign=ab_620_checklist). All are free without an account. The optional 20-question review combines the diagnostic and timed sets.
+NextGenCertPrep maintains this checklist independently of Microsoft. Import the [24-card AB-620 Anki deck (.apkg)](../anki/ab-620-copilot-studio-flashcards.apkg) ([TSV](../anki/ab-620-flashcards.tsv)), explore the [AB-620 Copilot Studio Pattern Picker](https://nextgencertprep.com/tools/ab-620-agent-pattern-picker/?utm_source=github&utm_medium=referral&utm_campaign=ab_620_picker), try the [planning example](https://nextgencertprep.com/ab-620/learn/?utm_source=github&utm_medium=referral&utm_campaign=ab_620_checklist#example-D1), take a [ten-question diagnostic](https://nextgencertprep.com/ab-620/diagnostic/?utm_source=github&utm_medium=referral&utm_campaign=ab_620_checklist) or use [ten different timed questions](https://nextgencertprep.com/ab-620/mock-exam/?utm_source=github&utm_medium=referral&utm_campaign=ab_620_checklist).
+
+Focused single-topic drills (3 original interactive questions each, zero sign-up):
+- [Dec 18 Planning, Workflows & Reusable Skills (50–55%)](https://nextgencertprep.com/ab-620/topics/dec-2026-planning-workflows/?utm_source=github&utm_medium=referral&utm_campaign=ab_620_checklist)
+- [MCP vs. Foundry IQ vs. Fabric IQ & Connectors (20–25%)](https://nextgencertprep.com/ab-620/topics/mcp-foundry-fabric-iq/?utm_source=github&utm_medium=referral&utm_campaign=ab_620_checklist)
+- [Solutions, Pipelines & Agent Evaluations (25–30%)](https://nextgencertprep.com/ab-620/topics/solutions-pipelines-evaluations/?utm_source=github&utm_medium=referral&utm_campaign=ab_620_checklist)
+- [AB-620 Exam Format, Pass Mark & 4-Week Study Plan](https://nextgencertprep.com/ab-620/topics/exam-guide-format-study-plan/?utm_source=github&utm_medium=referral&utm_campaign=ab_620_checklist)
+- [Microsoft AB-620 vs. AI-102 Comparison](https://nextgencertprep.com/ab-620/topics/ab-620-vs-ai-102/?utm_source=github&utm_medium=referral&utm_campaign=ab_620_checklist) · [Verified Official Sources](https://nextgencertprep.com/content-sources/?utm_source=github&utm_medium=referral&utm_campaign=ab_620_checklist)
 
 ---
 

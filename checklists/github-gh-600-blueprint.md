@@ -46,9 +46,16 @@ Look for the first pull request's identifier in the saved task state and check w
 
 </details>
 
-## Optional practice & Anki deck
+## Optional practice, focused topic guides & Anki deck
 
 NextGenCertPrep maintains this checklist independently of GitHub and Microsoft. Import the [24-card GH-600 Anki deck (.apkg)](../anki/gh-600-agentic-ai-flashcards.apkg) ([TSV](../anki/gh-600-flashcards.tsv)), try a free [tool-use example](https://nextgencertprep.com/gh-600/learn/?utm_source=github&utm_medium=referral&utm_campaign=gh_600_checklist#example-D2) or review [MCP permissions and approvals](https://nextgencertprep.com/tools/gh-600-mcp-cheat-sheet/?utm_source=github&utm_medium=referral&utm_campaign=gh_600_anki) without signing in.
+
+Focused single-topic drills (3 original interactive questions each, zero sign-up):
+- [MCP Primitives, stdio Hygiene & OAuth 2.1 (20–25%)](https://nextgencertprep.com/gh-600/topics/mcp-permissions-oauth/?utm_source=github&utm_medium=referral&utm_campaign=gh_600_checklist)
+- [Durable Checkpoints, Idempotent Recovery & Multi-Agent Control](https://nextgencertprep.com/gh-600/topics/checkpoints-multi-agent/?utm_source=github&utm_medium=referral&utm_campaign=gh_600_checklist)
+- [Agent Evaluation (pass@k vs. pass^k), Traces & Guardrails](https://nextgencertprep.com/gh-600/topics/evaluation-pass-k-guardrails/?utm_source=github&utm_medium=referral&utm_campaign=gh_600_checklist)
+- [GH-600 Exam Format, Pass Mark & 4-Week Study Plan](https://nextgencertprep.com/gh-600/topics/exam-guide-format-study-plan/?utm_source=github&utm_medium=referral&utm_campaign=gh_600_checklist)
+- [GitHub GH-600 vs. GH-300 Comparison](https://nextgencertprep.com/gh-600/topics/gh-600-vs-gh-300/?utm_source=github&utm_medium=referral&utm_campaign=gh_600_checklist) · [Verified Official Sources](https://nextgencertprep.com/content-sources/?utm_source=github&utm_medium=referral&utm_campaign=gh_600_checklist)
 
 ---
 
