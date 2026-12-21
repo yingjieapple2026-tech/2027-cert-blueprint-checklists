@@ -23,6 +23,15 @@ NextGenCertPrep maintains these checklists and provides the optional practice ex
 | [GitHub GH-600](checklists/github-gh-600-blueprint.md) | [Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/gh-600) gives tool use and environment interaction 20–25%. The Model Context Protocol (MCP) is part of that area. | Compare tool access with the actions the task requires. | [GitHub diagnostic](https://nextgencertprep.com/gh-600/diagnostic/?utm_source=github&utm_medium=referral&utm_campaign=gh_600_readme) |
 | [Microsoft AB-620](checklists/microsoft-ab-620-blueprint.md) | [The December 18 English outline](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-620) gives planning and configuration the largest share at 50–55%. | Trace a request from approval through testing. | [Microsoft diagnostic](https://nextgencertprep.com/ab-620/diagnostic/?utm_source=github&utm_medium=referral&utm_campaign=ab_620_readme) |
 
+## Free Anki flashcard decks (`.apkg` + `.tsv`)
+
+Prefer spaced repetition? Import these 100% original, MIT-licensed decks directly into Anki Desktop, AnkiWeb or AnkiMobile (or inspect the plain-text `.tsv` tables on GitHub):
+
+| Exam | Anki Deck (`.apkg`) | Plain-Text Table (`.tsv`) | Companion Interactive Tool |
+| --- | --- | --- | --- |
+| **GitHub GH-600** (24 cards, 6 domains) | [gh-600-agentic-ai-flashcards.apkg](anki/gh-600-agentic-ai-flashcards.apkg) | [gh-600-flashcards.tsv](anki/gh-600-flashcards.tsv) | [GH-600 MCP & Guardrails Cheat Sheet](https://nextgencertprep.com/tools/gh-600-mcp-cheat-sheet/?utm_source=github&utm_medium=referral&utm_campaign=gh_600_anki) |
+| **Microsoft AB-620** (24 cards, Dec 18 outline) | [ab-620-copilot-studio-flashcards.apkg](anki/ab-620-copilot-studio-flashcards.apkg) | [ab-620-flashcards.tsv](anki/ab-620-flashcards.tsv) | [AB-620 Copilot Studio Pattern Picker](https://nextgencertprep.com/tools/ab-620-agent-pattern-picker/?utm_source=github&utm_medium=referral&utm_campaign=ab_620_picker) |
+
 ## How to use the checklists
 
 1. Open a checklist and pick one task you would struggle to explain. Copy the checklist to your own notes to track progress.

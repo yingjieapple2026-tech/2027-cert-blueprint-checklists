@@ -38,9 +38,9 @@ Sketch the approval workflow and define what happens after rejection or timeout.
 
 </details>
 
-## Optional practice
+## Optional practice & Anki deck
 
-NextGenCertPrep maintains this checklist independently of Microsoft. Try the [planning example](https://nextgencertprep.com/ab-620/learn/?utm_source=github&utm_medium=referral&utm_campaign=ab_620_checklist#example-D1), take a [ten-question diagnostic](https://nextgencertprep.com/ab-620/diagnostic/?utm_source=github&utm_medium=referral&utm_campaign=ab_620_checklist) or use [ten different timed questions](https://nextgencertprep.com/ab-620/mock-exam/?utm_source=github&utm_medium=referral&utm_campaign=ab_620_checklist). All three are free without an account. The optional 20-question review combines the diagnostic and timed sets.
+NextGenCertPrep maintains this checklist independently of Microsoft. Import the [24-card AB-620 Anki deck (.apkg)](../anki/ab-620-copilot-studio-flashcards.apkg) ([TSV](../anki/ab-620-flashcards.tsv)), explore the [AB-620 Copilot Studio Pattern Picker](https://nextgencertprep.com/tools/ab-620-agent-pattern-picker/?utm_source=github&utm_medium=referral&utm_campaign=ab_620_picker), try the [planning example](https://nextgencertprep.com/ab-620/learn/?utm_source=github&utm_medium=referral&utm_campaign=ab_620_checklist#example-D1), take a [ten-question diagnostic](https://nextgencertprep.com/ab-620/diagnostic/?utm_source=github&utm_medium=referral&utm_campaign=ab_620_checklist) or use [ten different timed questions](https://nextgencertprep.com/ab-620/mock-exam/?utm_source=github&utm_medium=referral&utm_campaign=ab_620_checklist). All are free without an account. The optional 20-question review combines the diagnostic and timed sets.
 
 ---
 
