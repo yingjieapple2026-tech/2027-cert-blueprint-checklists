@@ -7,6 +7,8 @@ Have notes from an older exam? Test one decision before you rewrite them.
 
 Both exercises include worked answers and links to the relevant objectives. You can do them entirely on GitHub.
 
+If you prefer video, try the [five-search RAG example](https://youtu.be/vDtxUF1nfl4) or [check an old MLA-C01 note for data leakage](https://youtu.be/ilWY37viG-E). For Security+, [decide how much data a service can lose](https://youtu.be/Yted9jJ_1TI) before you compare your answer with the recovery target.
+
 ## Choose a checklist
 
 Use the exam code on your appointment to choose a checklist. These checklists cover selected skills from public exam guides reviewed on December 21, 2026. Check the provider’s registration page for your language, fee and exam format.
