@@ -39,7 +39,7 @@ No. Measure total end-to-end resolution time (including agent edits and approval
 
 ## Optional free practice & Anki deck
 
-NextGenCertPrep maintains this checklist independently of Google Cloud. Import the [20-card Google Cloud Gen AI Leader Anki deck (.apkg)](../anki/google-cloud-genai-leader-flashcards.apkg) ([TSV](../anki/gcp-genai-leader-flashcards.tsv)), take the zero-login [10-question diagnostic](https://nextgencertprep.com/generative-ai-leader/diagnostic/?utm_source=github&utm_medium=referral&utm_campaign=gcp_genai_checklist), or try the [timed practice set](https://nextgencertprep.com/generative-ai-leader/mock-exam/?utm_source=github&utm_medium=referral&utm_campaign=gcp_genai_checklist).
+NextGenCertPrep maintains this checklist independently of Google Cloud. Import the [20-card Google Cloud Gen AI Leader Anki deck (.apkg)](../anki/google-cloud-genai-leader-flashcards.apkg) ([TSV](../anki/gcp-genai-leader-flashcards.tsv)), open the [GCP Gen AI Leader Service & Strategy Picker](https://nextgencertprep.com/tools/gcp-genai-leader-service-picker/?utm_source=github&utm_medium=referral&utm_campaign=gcp_genai_picker), try the [Google Cloud Gen AI Leader practice exam checks](https://nextgencertprep.com/google-cloud-generative-ai-leader-practice-exam/?utm_source=github&utm_medium=referral&utm_campaign=gcp_genai_checklist), take the zero-login [10-question diagnostic](https://nextgencertprep.com/generative-ai-leader/diagnostic/?utm_source=github&utm_medium=referral&utm_campaign=gcp_genai_checklist), or try the [timed practice set](https://nextgencertprep.com/generative-ai-leader/mock-exam/?utm_source=github&utm_medium=referral&utm_campaign=gcp_genai_checklist).
 
 ---
 
