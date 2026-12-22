@@ -1,6 +1,6 @@
-# CCAR-F study checklist for Claude Certified Architect – Foundations
+# CCA-F / CCAR-F study checklist for Claude Certified Architect – Foundations
 
-Reviewed December 21, 2026 against the [Claude Certified Architect – Foundations Exam Guide (v1.2 · December 2026)](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1796944047/Claude+Certified+Architect+-+Foundations+Exam+Guide+%28v1.2%29.pdf). The guide lists 60 scenario-based questions in 120 minutes across four scenarios, a scaled passing score of 720/1000, and US$125 exam fee (confirm access and price with Anthropic before booking).
+Reviewed December 22, 2026 against the [Claude Certified Architect – Foundations Exam Guide (v1.2 · December 2026)](https://cc.sj-cdn.net/instructor/34hhd92iyp94a0gtbr15cy5jk/public/1796944047/Claude+Certified+Architect+-+Foundations+Exam+Guide+%28v1.2%29.pdf) (officially coded **CCAR-F** and widely searched as **CCA-F**). The guide lists 60 scenario-based questions in 120 minutes across four scenarios, a scaled passing score of 720/1000, and US$125 exam fee (confirm access and price with Anthropic before booking).
 
 The five percentages below follow the published v1.2 blueprint. The checkboxes are original review prompts.
 
