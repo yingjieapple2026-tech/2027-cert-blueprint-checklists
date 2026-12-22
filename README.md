@@ -27,6 +27,17 @@ NextGenCertPrep maintains these checklists and provides the optional practice ex
 | [Claude Developer – Foundations (CCDV-F)](checklists/claude-ccdv-f-blueprint.md) | [Exam Guide v1.1 (Dec 7, 2026)](https://cc.sj-cdn.net/instructor/6nizmqk8tpzpfjvt6qmmav7rh/public/1794946771/Claude_Certified_Developer_-_Foundations_Exam_Guide_Updated_Dec_7.pdf) weights Applications & Integration (20%) and Agents (17%). | Pin prompt, model version, and tool config in a regression suite. | [CCDV-F diagnostic](https://nextgencertprep.com/ccdv-f/diagnostic/?utm_source=github&utm_medium=referral&utm_campaign=ccdv_f_readme) |
 | [Google Cloud Generative AI Leader](checklists/google-cloud-genai-leader-blueprint.md) | [English Exam Guide](https://services.google.com/fh/files/misc/generative_ai_leader_exam_guide_english.pdf) puts Google Cloud offerings (≈35%) + fundamentals (≈30%) at ≈65%. | Compare end-to-end resolution time and rework, not draft speed alone. | [GCP Gen AI diagnostic](https://nextgencertprep.com/generative-ai-leader/diagnostic/?utm_source=github&utm_medium=referral&utm_campaign=gcp_genai_readme) |
 
+## Printable 1-page cram sheets & worksheets (PDF)
+
+Zero-login US Letter PDFs for desk review or team study groups:
+
+| Exam | 1-Page Printable PDF | Companion Interactive Tool |
+| --- | --- | --- |
+| **AWS MLA-C02 / ME1-C02** | [mla-c02-bedrock-sagemaker-cram-sheet.pdf](practice/mla-c02-bedrock-sagemaker-cram-sheet.pdf) | [AWS MLA-C02 Service Picker](https://nextgencertprep.com/tools/mla-c02-aws-service-picker/?utm_source=github&utm_medium=referral&utm_campaign=mla_c02_drill) |
+| **GitHub GH-600** | [gh-600-mcp-guardrails-cram-sheet.pdf](practice/gh-600-mcp-guardrails-cram-sheet.pdf) | [GH-600 MCP & Guardrails Cheat Sheet](https://nextgencertprep.com/tools/gh-600-mcp-cheat-sheet/?utm_source=github&utm_medium=referral&utm_campaign=gh_600_anki) |
+| **Microsoft AB-620** (Dec 18 outline) | [ab-620-copilot-studio-cram-sheet.pdf](practice/ab-620-copilot-studio-cram-sheet.pdf) | [AB-620 Copilot Studio Pattern Picker](https://nextgencertprep.com/tools/ab-620-agent-pattern-picker/?utm_source=github&utm_medium=referral&utm_campaign=ab_620_picker) |
+| **CompTIA Security+ SY0-801** | [security-plus-port-decisions.pdf](practice/security-plus-port-decisions.pdf) | [Common Ports & Protocols Drill](https://nextgencertprep.com/tools/common-ports-quiz/?utm_source=github&utm_medium=referral&utm_campaign=sy0_801_ports) |
+
 ## Free Anki flashcard decks (`.apkg` + `.tsv`)
 
 Prefer spaced repetition? Import these 100% original, MIT-licensed decks directly into Anki Desktop, AnkiWeb or AnkiMobile (or inspect the plain-text `.tsv` tables on GitHub):
