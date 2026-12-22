@@ -56,6 +56,7 @@ Focused single-topic drills (3 original interactive questions each, zero sign-up
 - [Agent Evaluation (pass@k vs. pass^k), Traces & Guardrails](https://nextgencertprep.com/gh-600/topics/evaluation-pass-k-guardrails/?utm_source=github&utm_medium=referral&utm_campaign=gh_600_checklist)
 - [GH-600 Exam Format, Pass Mark & 4-Week Study Plan](https://nextgencertprep.com/gh-600/topics/exam-guide-format-study-plan/?utm_source=github&utm_medium=referral&utm_campaign=gh_600_checklist)
 - [GitHub GH-600 vs. GH-300 Comparison](https://nextgencertprep.com/gh-600/topics/gh-600-vs-gh-300/?utm_source=github&utm_medium=referral&utm_campaign=gh_600_checklist) · [Verified Official Sources](https://nextgencertprep.com/content-sources/?utm_source=github&utm_medium=referral&utm_campaign=gh_600_checklist)
+- [AB-620 vs. GH-600 Exam Rules (Why GH-600 Is Closed-Book), Retake & Renewal](https://nextgencertprep.com/ab-620/topics/open-book-retake-free-renewal/?utm_source=github&utm_medium=referral&utm_campaign=gh_600_checklist) · [8-Exam Cost & Retake Planner](https://nextgencertprep.com/tools/exam-cost-retake-planner/?utm_source=github&utm_medium=referral&utm_campaign=gh_600_checklist)
 
 ---
 
